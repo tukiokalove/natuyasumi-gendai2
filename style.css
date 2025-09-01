@@ -1,0 +1,126 @@
+body {
+    font-family: 'Inter', sans-serif;
+    color: #1a202c;
+    line-height: 1.6;
+}
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #065f46;
+    text-align: center;
+    margin-bottom: 2rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 4px solid #34d399;
+    display: inline-block;
+}
+.card {
+    background-color: #ecfdf5;
+    border-radius: 1.5rem;
+    padding: 1.5rem;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.2);
+}
+.image-placeholder {
+    border-radius: 1.5rem;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    aspect-ratio: 16/9;
+}
+.hero-section {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('23276836_m.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+.hero-text {
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+.hero-text h1 {
+    font-size: 4rem;
+    font-weight: 700;
+}
+.hero-text p {
+    font-size: 1.5rem;
+    margin-top: 1rem;
+}
+/* モーダルのスタイル */
+.modal {
+    position: fixed;
+    z-index: 100;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    visibility: hidden;
+    opacity: 0;
+    transition: visibility 0s, opacity 0.3s ease-in-out;
+}
+.modal-content {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 1rem;
+    max-width: 800px;
+    width: 90%;
+    position: relative;
+    transform: scale(0.95);
+    transition: transform 0.3s ease-in-out;
+}
+.modal.active {
+    visibility: visible;
+    opacity: 1;
+}
+.modal.active .modal-content {
+    transform: scale(1);
+}
+.close-button {
+    position: absolute;
+    top: 1rem;
+    right: 1.5rem;
+    font-size: 2rem;
+    cursor: pointer;
+    color: #6b7280;
+    transition: color 0.2s ease;
+}
+.close-button:hover {
+    color: #1f2937;
+}
+/* 項目内の画像を小さくするスタイル */
+.content-image {
+    max-width: 50%; /* 画像の最大幅を50%に制限 */
+    height: auto;
+    margin: 0 auto; /* 中央に配置 */
+    display: block;
+}
+/* 画像とテキストを横並びにするためのスタイル調整 */
+.section-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+@media (min-width: 768px) {
+    .section-content {
+        flex-direction: row;
+        text-align: left;
+        align-items: flex-start;
+    }
+}

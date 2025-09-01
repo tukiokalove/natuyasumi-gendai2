@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>水の都・西条 | うちぬきが育むまち</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-gray-50">
+
+    <!-- 1. トップページ（メインビジュアル） -->
+    <header class="hero-section">
+        <div class="hero-text">
+            <h1>水の都・西条</h1>
+            <p>― うちぬきが育むまち ―</p>
+        </div>
+    </header>
+
+    <nav class="sticky top-0 bg-emerald-600 text-white shadow-lg z-50 py-4">
+        <ul class="flex justify-center space-x-6 text-lg">
+            <li><a href="#uchinuki-what" class="hover:text-emerald-200 transition-colors">うちぬきとは？</a></li>
+            <li><a href="#history" class="hover:text-emerald-200 transition-colors">歴史と文化</a></li>
+            <li><a href="#spots" class="hover:text-emerald-200 transition-colors">観光スポット</a></li>
+            <li><a href="#life" class="hover:text-emerald-200 transition-colors">くらしと水</a></li>
+            <li><a href="#future" class="hover:text-emerald-200 transition-colors">未来への取り組み</a></li>
+            <li><a href="#course" class="hover:text-emerald-200 transition-colors">モデルコース</a></li>
+            <li><a href="#access" class="hover:text-emerald-200 transition-colors">アクセス</a></li>
+        </ul>
+    </nav>
+
+    <main class="container py-16">
+
+        <!-- 2. うちぬきとは？（基礎知識） -->
+        <section id="uchinuki-what" class="mb-16">
+            <div class="flex flex-col items-center">
+                <h2 class="section-title">うちぬきとは？</h2>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8 items-center mt-8">
+                <div>
+                    <img src="2228600_s.jpg" alt="うちぬきの仕組み" class="image-placeholder">
+                </div>
+                <div>
+                    <p class="mb-4">
+                        「うちぬき」とは、地下水を掘り抜いて、自噴する井戸のことです。西条市は石鎚山系の伏流水が豊富にあり、その水圧によって水が自然に地表に湧き出ています。
+                    </p>
+                    <p class="mb-4">
+                        一般的な井戸水と異なり、ポンプを使わなくても常に水が湧き続けるのが特徴です。この清らかな水は、古くから市民の生活に欠かせないものとなっています。
+                    </p>
+                    <p>
+                        飲料水、料理、洗物、農業用水として利用され、まさに生活の中心です。街中いたるところで、うちぬきの水が静かに流れ続けています。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. 歴史と文化 -->
+        <section id="history" class="mb-16">
+            <div class="flex flex-col items-center">
+                <h2 class="section-title">歴史と文化</h2>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8 items-center mt-8">
+                <div>
+                    <p class="mb-4">
+                        うちぬきの利用は古く、江戸時代には西条藩が管理する重要な水源でした。城下町発展の基盤となり、水路が整備され、人々の生活を支えてきました。
+                    </p>
+                    <p class="mb-4">
+                        昭和60年には「うちぬきの湧水」として、環境省の「名水百選」に選定。その水質の高さと、生活に根差した文化が評価されました。
+                    </p>
+                    <p>
+                        現在でも、うちぬきを祝う「西条まつり」では、山車がうちぬきの水をかけて清める風習があります。水は街の文化と深く結びついています。
+                    </p>
+                </div>
+                <div>
+                    <img src="maturi.jpg" alt="西条まつり" class="image-placeholder">
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. 観光スポット紹介 -->
+        <section id="spots" class="mb-16">
+            <div class="flex flex-col items-center">
+                <h2 class="section-title">観光スポット</h2>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-8">
+                <!-- スポット1: 加茂川周辺のうちぬき -->
+                <div class="card p-6 cursor-pointer" onclick="showModal('加茂川周辺のうちぬき', '市の中心部を流れる加茂川沿いには、多くのうちぬきがあり、散策に最適です。川のせせらぎと水の音が心地よい空間です。<br><br><strong>住所:</strong> 愛媛県西条市大町')">
+                    <img src="kamo.jpg" alt="加茂川周辺" class="image-placeholder mb-4">
+                    <h3 class="text-xl font-semibold text-emerald-800 mb-2">加茂川周辺のうちぬき</h3>
+                    <p>
+                        川のせせらぎと水の音が心地よい空間です。詳細を見るにはクリックしてください。
+                    </p>
+                </div>
+                <!-- スポット2: うちぬき公園 -->
+                <div class="card p-6 cursor-pointer" onclick="showModal('うちぬき公園', 'JR伊予西条駅からも近く、うちぬきを象徴する公園です。旅の始まりに最適なスポットです。<br><br><strong>住所:</strong> 愛媛県西条市大町284-1')">
+                    <img src="eki.jpg" alt="うちぬき公園" class="image-placeholder mb-4">
+                    <h3 class="text-xl font-semibold text-emerald-800 mb-2">うちぬき公園</h3>
+                    <p>
+                        伊予西条駅からも近く、水を味わうことができます。詳細を見るにはクリックしてください。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. くらしと水 -->
+        <section id="life" class="mb-16">
+            <div class="flex flex-col items-center">
+                <h2 class="section-title">くらしと水</h2>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8 items-center mt-8">
+                <div class="card p-6">
+                    <h3 class="text-2xl font-semibold text-emerald-800 mb-4">うちぬきの水で作る名物</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-700">
+                        <li><strong>日本酒:</strong> 打ち抜き水は酒造りに最適な水質を持ち、多くの酒蔵で質の高い日本酒が生まれています。</li>
+                        <li><strong>豆腐:</strong> まろやかな水を使うことで、滑らかな口当たりの美味しい豆腐が作られます。</li>
+                        <li><strong>和菓子:</strong> 繊細な和菓子の風味を引き立てる、清らかな水が欠かせません。</li>
+                        <li><strong>農作物:</strong> 豊かな水は、米や野菜など、地元の農産物を美味しく育てます。</li>
+                    </ul>
+                </div>
+                <div>
+                    <img src="23276838_s.jpg" alt="うちぬきを使った製品" class="image-placeholder">
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. 守る取り組み（未来へ） -->
+        <section id="future" class="mb-16">
+            <div class="flex flex-col items-center">
+                <h2 class="section-title">未来へ―守る取り組み</h2>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8 items-center mt-8">
+                <div>
+                    <img src="sdgs.jpg" alt="水質保全の取り組み" class="image-placeholder">
+                </div>
+                <div>
+                    <p class="mb-4">
+                        この貴重な水を未来に残すため、市民や行政が一体となって水質保全に取り組んでいます。
+                    </p>
+                    <ul class="list-disc list-inside space-y-2 text-gray-700">
+                        <li><strong>水質保全:</strong> 定期的な水質調査を行い、うちぬきの清らかさを守っています。</li>
+                        <li><strong>教育・啓発:</strong> 学校教育や市民活動を通じて、水の恵みと大切さを次世代に伝えています。</li>
+                        <li><strong>環境活動:</strong> 加茂川の清掃活動など、地域全体でうちぬきの水を育む環境づくりに努めています。</li>
+                    </ul-sidebar>
+                    <p class="mt-6 mb-4 font-semibold text-emerald-800">
+                        SDGsとのつながり
+                    </p>
+                    <p>
+                        西条の打ち抜き水は、国連が掲げるSDGs（持続可能な開発目標）とも深く結びついています。特に「**6. 安全な水とトイレを世界中に**」と「**14. 海の豊かさを守ろう**」という目標に貢献しています。清らかな水資源の保全は、すべての人に安全な水を届ける基盤となり、健全な生態系を守ることに繋がります。西条市の取り組みは、まさに地域レベルでの持続可能な社会の実現を体現しているのです。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. 観光モデルコース -->
+        <section id="course" class="mb-16">
+            <div class="flex flex-col items-center">
+                <h2 class="section-title">観光モデルコース</h2>
+            </div>
+            <div class="card p-6 mt-8">
+                <h3 class="text-2xl font-semibold text-emerald-800 mb-4">うちぬき散策コース（約2時間）</h3>
+                <ol class="list-decimal list-inside space-y-4 text-gray-700">
+                    <li><strong>西条駅:</strong> JR伊予西条駅に到着。まずは観光案内所で地図をゲット。</li>
+                    <li><strong>うちぬき公園:</strong> 駅から徒歩10分。水を味わってみましょう。</li>
+                    <li><strong>商店街散策:</strong> 公園から続く商店街へ。うちぬきを使ったお豆腐やお菓子を味わえます。</li>
+                    <li><strong>加茂川沿い:</strong> 加茂川へ出て、心地よい水の音を聞きながら散歩。</li>
+                    <li><strong>酒蔵見学:</strong> 多くの酒蔵が点在。試飲できる場所も。</li>
+                    <li><strong>解散:</strong> 西条の水の恵みを満喫したら、お土産を手に帰路へ。</li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- 9. アクセス・地図 -->
+        <section id="access" class="mb-16">
+            <div class="flex flex-col items-center">
+                <h2 class="section-title">アクセス・地図</h2>
+            </div>
+            <div class="card p-6 mt-8">
+                <p class="mb-2"><strong>住所:</strong> 愛媛県西条市大町</p>
+                <p>JR伊予西条駅から徒歩圏内に多くのスポットがあります。</p>
+                <p>周辺に無料駐車場もございますので、お車でもお越しいただけます。</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 10. まとめ・キャッチコピー -->
+    <footer class="bg-emerald-800 text-white py-12 text-center">
+        <div class="container">
+            <h2 class="text-3xl font-bold mb-4">西条の水は、まちの宝。</h2>
+            <p>&copy; 2024 西条の打ち抜き水. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- モーダルウィンドウ -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button" onclick="closeModal()">&times;</span>
+            <h3 id="modal-title" class="text-2xl font-semibold text-emerald-800 mb-2"></h3>
+            <p id="modal-description" class="text-gray-700"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
